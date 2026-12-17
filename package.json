@@ -39,7 +39,7 @@
   },
   "homepage": "https://github.com/scaljeri/di-xxl",
   "dependencies": {
-    "glob": "7.1.4",
+    "glob": "14.0.6",
     "yargs": "14.2.0"
   },
   "devDependencies": {
